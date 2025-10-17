@@ -1,0 +1,57 @@
+<extends src="layouts/main.html">
+  <block name="template">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f5f7fa; font-family:'Helvetica Neue',Arial,sans-serif;">
+      <tr>
+        <td align="center" style="padding:50px 20px;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px; background:#ffffff; border-radius:14px; overflow:hidden; box-shadow:0 8px 30px rgba(0,0,0,0.15);">
+            <tr>
+              <td align="center" style="background:linear-gradient(135deg, #012c54, #025aa1); padding:36px 24px 28px;">
+                <img src="@images/nexus.png" alt="Nexus Insurance Logo" width="100" style="border-radius:10px; display:block; margin:0 auto 18px;">
+                <h1 style="margin:0; font-size:28px; color:#ffffff; font-weight:800; letter-spacing:0.5px;">Your Motor Policy Renewal</h1>
+                <p style="margin:12px 0 0; color:#cbd5e1; font-size:15px;">Underwritten by <strong style="color:#ffffff;">{{ underwriter_name }}</strong></p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:40px 32px; color:#0f172a; line-height:1.7;">
+                <p style="font-size:16px; margin:0 0 18px;">Dear {{ recipient_name }},</p>
+                <p style="font-size:15px; margin:0 0 16px;">
+                  Your policy with <strong>{{ underwriter_name }}</strong> Motor Insurance is up for renewal on <strong style="color:#dc2626;">{{ renewal_date }}</strong>.
+                </p>
+                <p style="font-size:15px; margin:0 0 16px;">
+                  Please review your policy to ensure your current cover still meets your needs. If you’d like to make changes or discuss your options, kindly reach out before <strong>{{ renewal_date }}</strong>.
+                </p>
+                <p style="font-size:15px; margin:0 0 16px;">
+                  To renew quickly, simply reply to this message or call <strong>{{ phone_number }}</strong>. You can also visit <a href="{{ https://nexus.ke// }}" style="color:#025aa1; text-decoration:underline; font-weight:600;">our website</a> to complete your renewal online.
+                </p>
+                <p style="font-size:15px; margin:0 0 28px;">
+                  Thank you for your continued trust in <strong>{{ intermediary_name }}</strong>.
+                </p>
+                <div style="text-align:center;">
+                  <a href="{{ https://nexus.ke// }}" style="background:linear-gradient(135deg,#facc15,#eab308); color:#111827; padding:16px 36px; border-radius:12px; text-decoration:none; font-size:16px; font-weight:800; letter-spacing:0.3px; display:inline-block; box-shadow:0 4px 14px rgba(250,204,21,0.5);">
+                    Renew My Policy Now
+                  </a>
+                </div>
+                <p style="margin:28px 0 0; font-size:13px; color:#475569; text-align:center;">
+                  Need help? Contact us at <a href="mailto:{{ support_email }}" style="color:#025aa1; text-decoration:underline; font-weight:600;">{{ support_email }}</a>.
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" style="padding:28px 16px; background:#012c54; color:#cbd5e1; font-size:13px;">
+                <p style="margin:0 0 12px; font-weight:600; color:#facc15;">Stay Connected</p>
+                <p style="margin:0 0 16px;">
+                  <a href="{{ https://www.facebook.com }}" style="margin:0 8px;"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="22" alt="Facebook" style="display:inline-block;"></a>
+                  <a href="{{ https://www.twitter.com }}" style="margin:0 8px;"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" width="22" alt="Twitter" style="display:inline-block;"></a>
+                  <a href="{{ https://www.instagram.com }}" style="margin:0 8px;"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" width="22" alt="Instagram" style="display:inline-block;"></a>
+                  <a href="{{ https://www.linkedin.com }}" style="margin:0 8px;"><img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" width="22" alt="LinkedIn" style="display:inline-block;"></a>
+                </p>
+                <p style="margin:0; font-size:12px; color:#94a3b8;">&copy; {{ current_year }} {{ intermediary_name }}. All rights reserved.</p>
+                <p style="margin:6px 0 0;"><a href="{{ unsubscribe_link }}" style="color:#64748b; text-decoration:underline;">Unsubscribe</a></p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </block>
+</extends>
